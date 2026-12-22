@@ -1,8 +1,8 @@
 # Your Fridge Writes Your Dating Profile
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
+[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/anjayammar74-ship-it/makefun-u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/rank.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/anjayammar74-ship-it/makefun-u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
 One-line entry for the make.fun bounty
 [Your Fridge Writes Your Dating Profile](https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d):
